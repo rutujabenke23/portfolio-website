@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio website of Rutuja Benke, an IT engineering student and web developer.">
+    <title>Rutuja Benke | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <nav class="navbar" aria-label="Main navigation">
+            <a class="logo" href="#home" aria-label="Go to home">Rutuja<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-container">
+                <div class="hero-text">
+                    <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+                    <h1>Hello, I'm <span>Rutuja Benke</span></h1>
+                    <h2>Second Year IT Engineering Student</h2>
+                    <p>
+                        I am passionate about programming, problem solving, and web development.
+                        I enjoy learning new technologies and building useful, creative projects.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn">View My Work</a>
+                        <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                    </div>
+                </div>
+                <div class="hero-image" aria-label="Rutuja Benke initials">
+                    <div class="profile-circle">RB</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="about">
+            <div class="section-heading">
+                <p class="eyebrow">GET TO KNOW ME</p>
+                <h2>About Me</h2>
+            </div>
+            <div class="about-card">
+                <p>
+                    I am an enthusiastic IT engineering student focused on learning web development
+                    and software fundamentals. I enjoy turning ideas into responsive, easy-to-use
+                    projects while improving my HTML, CSS, and programming skills.
+                </p>
+                <p>
+                    My goal is to grow as a developer, solve real-world problems, and contribute
+                    to meaningful technology projects.
+                </p>
+            </div>
+        </section>
+
+        <section class="section" id="skills">
+            <div class="section-heading">
+                <p class="eyebrow">WHAT I KNOW</p>
+                <h2>My Skills</h2>
+            </div>
+            <div class="card-grid">
+                <article class="card skill-card">
+                    <div class="card-icon">&lt;/&gt;</div>
+                    <h3>HTML</h3>
+                    <p>Semantic structure, forms, accessibility, and clean document markup.</p>
+                </article>
+                <article class="card skill-card">
+                    <div class="card-icon">{ }</div>
+                    <h3>CSS</h3>
+                    <p>Flexbox, grid, animations, media queries, and modern responsive layouts.</p>
+                </article>
+                <article class="card skill-card">
+                    <div class="card-icon">JS</div>
+                    <h3>JavaScript</h3>
+                    <p>Programming fundamentals and interactive client-side functionality.</p>
+                </article>
+                <article class="card skill-card">
+                    <div class="card-icon">C</div>
+                    <h3>C &amp; C++</h3>
+                    <p>Logic building, data structures, problem solving, and object-oriented basics.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section" id="projects">
+            <div class="section-heading">
+                <p class="eyebrow">MY WORK</p>
+                <h2>Featured Projects</h2>
+            </div>
+            <div class="card-grid">
+                <article class="card project-card">
+                    <div class="project-preview preview-purple">Portfolio</div>
+                    <div class="project-content">
+                        <h3>Personal Portfolio</h3>
+                        <p>A responsive portfolio website built with semantic HTML and modern CSS.</p>
+                        <ul class="tags" aria-label="Technologies used">
+                            <li>HTML</li>
+                            <li>CSS</li>
+                        </ul>
+                    </div>
+                </article>
+                <article class="card project-card">
+                    <div class="project-preview preview-blue">Student App</div>
+                    <div class="project-content">
+                        <h3>Student Information System</h3>
+                        <p>A simple project interface for organizing and managing student details.</p>
+                        <ul class="tags" aria-label="Technologies used">
+                            <li>C++</li>
+                            <li>OOP</li>
+                        </ul>
+                    </div>
+                </article>
+                <article class="card project-card">
+                    <div class="project-preview preview-pink">Calculator</div>
+                    <div class="project-content">
+                        <h3>Web Calculator</h3>
+                        <p>A clean calculator interface for basic arithmetic operations.</p>
+                        <ul class="tags" aria-label="Technologies used">
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>JavaScript</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section" id="contact">
+            <div class="section-heading">
+                <p class="eyebrow">LET'S CONNECT</p>
+                <h2>Contact Me</h2>
+            </div>
+            <div class="contact-layout">
+                <div class="contact-info">
+                    <h3>Have a project or idea?</h3>
+                    <p>Feel free to reach out. I would be happy to connect and learn together.</p>
+                    <div class="contact-detail">
+                        <strong>Email</strong>
+                        <a href="mailto:rutuja@example.com">rutuja@example.com</a>
+                    </div>
+                    <div class="contact-detail">
+                        <strong>Location</strong>
+                        <span>Maharashtra, India</span>
+                    </div>
+                </div>
+                <form class="contact-form" action="#" method="post">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" placeholder="Your name" required>
+
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Your email" required>
+
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Your message" required></textarea>
+
+                    <button type="submit" class="btn">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Rutuja Benke. All Rights Reserved.</p>
+        <a href="#home">Back to top ↑</a>
+    </footer>
+</body>
+</html>
